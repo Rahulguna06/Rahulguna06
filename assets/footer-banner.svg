@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" fill="none">
+  <defs>
+    <linearGradient id="v4Bg" x1="0" y1="0" x2="1200" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04060C"/>
+      <stop offset="50%" stop-color="#080F20"/>
+      <stop offset="100%" stop-color="#04060C"/>
+    </linearGradient>
+    <linearGradient id="v4Edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0094FF" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#00EEC6" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#9B4DEB" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#9B4DEB" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <polygon points="20,2 1180,2 1198,20 1198,72 1180,90 20,90 2,72 2,20" fill="url(#v4Bg)" stroke="url(#v4Edge)" stroke-width="1.5"/>
+  <path d="M26 46 H160 L182 28 H254" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="254" cy="28" r="3" fill="#00EEC6"/>
+  <path d="M1174 46 H1040 L1018 64 H946" stroke="#9B4DEB" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="946" cy="64" r="3" fill="#00F0FF"/>
+  <text x="600" y="38" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">RAHUL G  —  THE DEVELOPER EXPERIENCE</text>
+  <text x="600" y="63" text-anchor="middle" fill="#00EEC6" font-family="Consolas, monospace" font-size="12.5" letter-spacing="2">ENGINEERING INTELLIGENCE. BUILDING THE FUTURE.  •  5× NATIONAL HACKATHON FINALIST</text>
+</svg>

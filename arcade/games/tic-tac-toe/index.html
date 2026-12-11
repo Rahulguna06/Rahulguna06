@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe AI // RAHUL'S DEVELOPER ARCADE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="game-hud">
+    <a class="nav-btn" href="../../index.html">&larr; ARCADE HUB</a>
+    <div class="game-title">MOD_02 // <span>TIC-TAC-TOE AI</span></div>
+    <div class="hud-right">
+      <button id="sound-btn" class="nav-btn" type="button" aria-pressed="true">SFX: ON</button>
+      <button id="restart-btn" class="nav-btn accent" type="button">NEW ROUND</button>
+    </div>
+  </header>
+
+  <main class="arena">
+    <section class="config-bar" aria-label="AI difficulty selection">
+      <div class="difficulty-group" role="radiogroup" aria-label="AI Difficulty">
+        <button class="diff-btn" data-diff="easy" type="button">ROOKIE</button>
+        <button class="diff-btn active" data-diff="medium" type="button">TACTICAL</button>
+        <button class="diff-btn" data-diff="hard" type="button">UNBEATABLE</button>
+      </div>
+      <button id="starter-btn" class="nav-btn" type="button">FIRST MOVE: YOU (X)</button>
+    </section>
+
+    <section class="scoreboard" aria-label="Match scoreboard">
+      <div class="score-card cyan"><span>YOU (X)</span><strong id="score-x">0</strong></div>
+      <div class="score-card grey"><span>DRAWS</span><strong id="score-d">0</strong></div>
+      <div class="score-card purple"><span>AI CORE (O)</span><strong id="score-o">0</strong></div>
+    </section>
+
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite">YOUR TURN — DEPLOY X</div>
+
+    <section id="board" class="board" aria-label="Tic-Tac-Toe 3 by 3 board">
+      <button class="cell" data-idx="0" type="button" aria-label="Cell 1"></button>
+      <button class="cell" data-idx="1" type="button" aria-label="Cell 2"></button>
+      <button class="cell" data-idx="2" type="button" aria-label="Cell 3"></button>
+      <button class="cell" data-idx="3" type="button" aria-label="Cell 4"></button>
+      <button class="cell" data-idx="4" type="button" aria-label="Cell 5"></button>
+      <button class="cell" data-idx="5" type="button" aria-label="Cell 6"></button>
+      <button class="cell" data-idx="6" type="button" aria-label="Cell 7"></button>
+      <button class="cell" data-idx="7" type="button" aria-label="Cell 8"></button>
+      <button class="cell" data-idx="8" type="button" aria-label="Cell 9"></button>
+    </section>
+
+    <div class="hint-line">
+      <strong>CONTROLS:</strong> Tap any cell or press keys <code>1–9</code> &bull; Press <code>R</code> for a new round
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

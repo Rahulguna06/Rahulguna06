@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Quiz Arena // RAHUL'S DEVELOPER ARCADE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="game-hud">
+    <a class="nav-btn" href="../../index.html">&larr; ARCADE HUB</a>
+    <div class="game-title">MOD_05 // <span>CODE QUIZ ARENA</span></div>
+    <div class="hud-right">
+      <button id="sound-btn" class="nav-btn" type="button" aria-pressed="true">SFX: ON</button>
+      <button id="restart-btn" class="nav-btn accent" type="button">RESTART</button>
+    </div>
+  </header>
+
+  <main class="arena">
+    <section class="track-bar" aria-label="Quiz topic selector">
+      <button class="track-btn active" data-track="ALL" type="button">MIXED ARENA (10)</button>
+      <button class="track-btn" data-track="Java" type="button">JAVA</button>
+      <button class="track-btn" data-track="C" type="button">C</button>
+      <button class="track-btn" data-track="Python" type="button">PYTHON</button>
+      <button class="track-btn" data-track="JavaScript" type="button">JAVASCRIPT</button>
+      <button class="track-btn" data-track="Electronics" type="button">ELECTRONICS</button>
+    </section>
+
+    <section class="stats-bar" aria-label="Quiz telemetry">
+      <div class="stat-box"><span>QUESTION</span><strong id="q-progress">1/10</strong></div>
+      <div class="stat-box"><span>SCORE</span><strong id="score">0</strong></div>
+      <div class="stat-box"><span>STREAK</span><strong id="streak">0</strong></div>
+      <div class="stat-box"><span>BEST</span><strong id="best">0</strong></div>
+    </section>
+
+    <div class="progress-track" aria-hidden="true">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <section id="quiz-card" class="quiz-card">
+      <div class="card-meta">
+        <span id="topic-pill" class="topic-pill">JAVA</span>
+        <span id="q-index" class="q-index">SIGNAL #01</span>
+      </div>
+      <h1 id="question-text" class="question-text">Loading challenge...</h1>
+      <div id="options" class="options-grid" role="group" aria-label="Answer choices"></div>
+      <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+      <div class="card-footer">
+        <span class="key-hint">KEYS 1–4 TO ANSWER &bull; ENTER FOR NEXT</span>
+        <button id="next-btn" class="primary-btn hidden" type="button">NEXT CHALLENGE &rarr;</button>
+      </div>
+    </section>
+
+    <section id="result-card" class="result-card hidden" aria-live="polite">
+      <div class="result-kicker">ARENA EVALUATION COMPLETE</div>
+      <h2 id="result-rank">SYSTEMS ARCHITECT</h2>
+      <p id="result-summary"></p>
+      <div class="result-metrics">
+        <div><span>ACCURACY</span><strong id="res-acc">0%</strong></div>
+        <div><span>FINAL SCORE</span><strong id="res-score">0</strong></div>
+        <div><span>MAX STREAK</span><strong id="res-streak">0</strong></div>
+      </div>
+      <button id="play-again-btn" class="primary-btn" type="button">RUN NEW SESSION</button>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

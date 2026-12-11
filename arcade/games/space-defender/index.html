@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Defender // RAHUL'S DEVELOPER ARCADE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="game-hud">
+    <a class="nav-btn" href="../../index.html">&larr; ARCADE HUB</a>
+    <div class="game-title">MOD_04 // <span>SPACE DEFENDER</span></div>
+    <div class="hud-right">
+      <button id="sound-btn" class="nav-btn" type="button" aria-pressed="true">SFX: ON</button>
+      <button id="pause-btn" class="nav-btn" type="button">PAUSE</button>
+      <button id="restart-btn" class="nav-btn accent" type="button">RESTART</button>
+    </div>
+  </header>
+
+  <main class="arena">
+    <section class="stats-bar" aria-label="Space Defender HUD">
+      <div class="stat-box"><span>SCORE</span><strong id="score">0</strong></div>
+      <div class="stat-box"><span>BEST</span><strong id="best">0</strong></div>
+      <div class="stat-box"><span>WAVE</span><strong id="wave">1</strong></div>
+      <div class="stat-box"><span>SHIELDS</span><strong id="lives">3</strong></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="space-canvas" width="600" height="460" aria-label="Space Defender Arena"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-kicker" id="overlay-kicker">ORBITAL DEFENSE SYSTEM</div>
+          <h1 id="overlay-title">SPACE DEFENDER</h1>
+          <p id="overlay-msg">Intercept incoming cyber-drone waves with plasma fire. Collect green cores for shield &amp; rapid-fire overdrive.</p>
+          <button id="start-btn" class="primary-btn" type="button">LAUNCH INTERCEPTOR</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="touch-controls" aria-label="Touch controls">
+      <button id="btn-left" class="ctrl-btn" type="button" aria-label="Move Left">&#9664; LEFT</button>
+      <button id="btn-fire" class="ctrl-btn fire" type="button" aria-label="Fire Plasma">⚡ FIRE</button>
+      <button id="btn-right" class="ctrl-btn" type="button" aria-label="Move Right">RIGHT &#9654;</button>
+    </div>
+
+    <div class="hint-line">
+      <strong>KEYBOARD:</strong> Arrows or A/D to pilot &bull; Space / W to fire &bull; P to pause &bull; R to restart
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none">
+  <defs>
+    <linearGradient id="v2Beam" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00A3FF" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#00A3FF" stop-opacity="0.55"/>
+      <stop offset="38%" stop-color="#00F5FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="1"/>
+      <stop offset="62%" stop-color="#9D4EDD" stop-opacity="0.95"/>
+      <stop offset="85%" stop-color="#9D4EDD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9D4EDD" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="v2Glow" x="-5%" y="-50%" width="110%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M16 14 H486 L502 6 H698 L714 14 H1184" stroke="url(#v2Beam)" stroke-width="1.6" filter="url(#v2Glow)"/>
+  <path d="M510 22 H690" stroke="url(#v2Beam)" stroke-width="1" stroke-opacity="0.65"/>
+  <polygon points="592,14 600,7 608,14 600,21" fill="#00FF9C" filter="url(#v2Glow)"/>
+  <rect x="536" y="12" width="38" height="4" rx="2" fill="#00F5FF" fill-opacity="0.85"/>
+  <rect x="626" y="12" width="38" height="4" rx="2" fill="#9D4EDD" fill-opacity="0.85"/>
+  <circle cx="468" cy="14" r="2.2" fill="#00A3FF"/>
+  <circle cx="732" cy="14" r="2.2" fill="#9D4EDD"/>
+</svg>

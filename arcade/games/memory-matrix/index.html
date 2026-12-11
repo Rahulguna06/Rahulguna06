@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Matrix // RAHUL'S DEVELOPER ARCADE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="game-hud">
+    <a class="nav-btn" href="../../index.html">&larr; ARCADE HUB</a>
+    <div class="game-title">MOD_03 // <span>MEMORY MATRIX</span></div>
+    <div class="hud-right">
+      <button id="sound-btn" class="nav-btn" type="button" aria-pressed="true">SFX: ON</button>
+      <button id="restart-btn" class="nav-btn accent" type="button">RESTART</button>
+    </div>
+  </header>
+
+  <main class="arena">
+    <section class="toolbar" aria-label="Difficulty selector">
+      <div class="diff-group" role="radiogroup" aria-label="Matrix grid size">
+        <button class="diff-btn active" data-pairs="6" type="button">4×3 STANDARD</button>
+        <button class="diff-btn" data-pairs="8" type="button">4×4 TACTICAL</button>
+        <button class="diff-btn" data-pairs="12" type="button">6×4 OVERDRIVE</button>
+      </div>
+    </section>
+
+    <section class="stats-bar" aria-label="Matrix stats">
+      <div class="stat-box"><span>TIME</span><strong id="timer">00:00</strong></div>
+      <div class="stat-box"><span>MOVES</span><strong id="moves">0</strong></div>
+      <div class="stat-box"><span>MATCHES</span><strong id="matches">0/6</strong></div>
+      <div class="stat-box"><span>SCORE</span><strong id="score">0</strong></div>
+      <div class="stat-box"><span>BEST</span><strong id="best">0</strong></div>
+    </section>
+
+    <section id="grid" class="matrix-grid cols-4" aria-label="Memory cards grid"></section>
+
+    <div id="victory-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="victory-title">
+      <div class="modal-card">
+        <div class="modal-kicker">NEURAL MATRIX SYNCHRONIZED</div>
+        <h2 id="victory-title">STAGE CLEARED</h2>
+        <p id="victory-summary"></p>
+        <button id="play-again-btn" class="primary-btn" type="button">PLAY AGAIN</button>
+      </div>
+    </div>
+
+    <div class="hint-line">
+      <strong>CONTROLS:</strong> Tap or click any two nodes to synchronize matching engineering glyphs &bull; Press <code>R</code> to restart
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
