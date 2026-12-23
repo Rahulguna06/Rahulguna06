@@ -88,12 +88,20 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github_dark" alt="Rahul G GitHub Stats" width="49%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github_dark" alt="Rahul G GitHub Stats" width="48%" />
   </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github_dark" alt="Rahul G Top Languages" width="48%" />
+  </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Rahulguna06&theme=github-dark-blue&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Rahulguna06&theme=default&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=github-dark-blue&hide_border=true" alt="Rahul G Contribution Streak" width="49%" />
+    <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=github-dark-blue&hide_border=true" alt="Rahul G Contribution Streak" width="68%" />
   </picture>
 </p>
 
