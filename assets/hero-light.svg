@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none" role="img" aria-label="Rahul G — Full-Stack Software, Embedded Systems and Edge AI">
+  <defs>
+    <pattern id="grid-l" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#d0d7de"/>
+    </pattern>
+    <linearGradient id="accent-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="60%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f6f8fa" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#f6f8fa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="248" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="246" rx="15" fill="url(#grid-l)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="15" fill="url(#fade-l)"/>
+
+  <!-- Subtle precision geometric motif on right -->
+  <g stroke="#afb8c1" stroke-width="1.5" opacity="0.9">
+    <path d="M900 72 H1010 L1035 97 H1125"/>
+    <path d="M940 128 H1040 L1065 103 H1145"/>
+    <path d="M965 178 H1070 L1095 153 H1145"/>
+    <circle cx="900" cy="72" r="4" fill="#f6f8fa" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="1125" cy="97" r="4" fill="#0284c7"/>
+    <circle cx="940" cy="128" r="4" fill="#f6f8fa" stroke="#4f46e5" stroke-width="2"/>
+    <circle cx="1145" cy="103" r="3.5" fill="#4f46e5"/>
+    <circle cx="965" cy="178" r="4" fill="#f6f8fa" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="1145" cy="153" r="3.5" fill="#8c959f"/>
+  </g>
+
+  <!-- Left accent rule -->
+  <rect x="52" y="54" width="52" height="3" rx="1.5" fill="url(#accent-l)"/>
+
+  <!-- Eyebrow -->
+  <text x="52" y="84" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">CHENNAI, INDIA  ·  ECE UNDERGRADUATE</text>
+
+  <!-- Main Heading -->
+  <text x="52" y="140" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Rahul G</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="177" fill="#32383f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Full-Stack Software, Embedded Systems &amp; Edge AI</text>
+
+  <!-- Footer metadata strip -->
+  <text x="52" y="212" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">5× National Hackathon Finalist</text>
+  <text x="312" y="212" fill="#afb8c1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">/</text>
+  <text x="330" y="212" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">TypeScript · Java · C/C++ · Python · React · ESP32</text>
+</svg>
