@@ -36,7 +36,7 @@
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Rahulguna06/devforge-kit">devforge-kit</a></strong><br />
-      <sub>Zero-dependency developer toolbox shipping 21 interactive tools across a pure ES module library, stdin-capable CLI, and no-build local web app. Pure-JS SHA-256, WCAG 2.1 contrast checker, cron explainer, SemVer matcher, and 40 passing <code>node:test</code> tests with GitHub Actions CI.</sub><br /><br />
+      <sub>Zero-dependency developer toolbox (v1.1.0) shipping 33+ utilities across a pure ES module library, stdin-capable CLI, and no-build web app. Base32/64, CIDR, SHA-256, WCAG contrast, color-blindness sim, cron, SemVer, <code>.env</code>/INI, and 52 passing <code>node:test</code> tests with CI.</sub><br /><br />
       <code>JavaScript</code> <code>Node.js</code> <code>CLI</code> <code>CI</code>
     </td>
     <td width="50%" valign="top">
