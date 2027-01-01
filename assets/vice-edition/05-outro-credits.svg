@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="End of Reel — Press Start to Connect">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090318"/>
+      <stop offset="50%" stop-color="#270A3D"/>
+      <stop offset="100%" stop-color="#090318"/>
+    </linearGradient>
+    <linearGradient id="line5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#FF2A85"/>
+      <stop offset="78%" stop-color="#FFC857"/>
+      <stop offset="100%" stop-color="#FFC857" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2A85" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip5">
+      <rect x="0" y="0" width="1200" height="140" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blinkText { 0%, 60% { opacity: 1; } 75%, 100% { opacity: 0.35; } }
+    @keyframes scanV { 0% { transform: translateY(-40px); } 100% { transform: translateY(150px); } }
+    .bt { animation: blinkText 2s ease-in-out infinite; }
+    .sv { animation: scanV 4.5s linear infinite; }
+  </style>
+
+  <g clip-path="url(#clip5)">
+    <rect width="1200" height="140" fill="url(#bg5)"/>
+    <rect x="0" y="18" width="1200" height="2" fill="url(#line5)"/>
+    <rect x="0" y="120" width="1200" height="2" fill="url(#line5)"/>
+
+    <text x="600" y="54" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="4" fill="#00F0FF">REEL 05 // END CREDITS</text>
+    <text x="600" y="88" text-anchor="middle" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="30" letter-spacing="6" fill="#FFFFFF" class="bt">PRESS START TO CONNECT</text>
+    <text x="600" y="110" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2.4" fill="#FF9AC6">LINKEDIN  ·  LEETCODE  ·  EMAIL  ·  DEVELOPER ARCADE  ·  @RAHULGUNA06</text>
+
+    <rect class="sv" x="0" y="0" width="1200" height="36" fill="url(#scan5)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="138.5" rx="13.5" fill="none" stroke="url(#line5)" stroke-width="1.5"/>
+  </g>
+</svg>
