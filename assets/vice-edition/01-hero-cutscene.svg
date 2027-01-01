@@ -1,27 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Rahul G — Full-Stack Software, Embedded Systems and Edge AI">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#090418"/>
-      <stop offset="32%" stop-color="#220A3A"/>
-      <stop offset="56%" stop-color="#7B185A"/>
-      <stop offset="72%" stop-color="#E62E7A"/>
-      <stop offset="86%" stop-color="#FF7A45"/>
+      <stop offset="0%" stop-color="#070214"/>
+      <stop offset="38%" stop-color="#190730"/>
+      <stop offset="62%" stop-color="#6B1452"/>
+      <stop offset="78%" stop-color="#E62E7A"/>
+      <stop offset="90%" stop-color="#FF7A45"/>
       <stop offset="100%" stop-color="#FFC857"/>
     </linearGradient>
     <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFF099"/>
-      <stop offset="45%" stop-color="#FF9F43"/>
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="50%" stop-color="#FF8C42"/>
       <stop offset="100%" stop-color="#FF2A85"/>
     </linearGradient>
     <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#190428"/>
       <stop offset="45%" stop-color="#0C031B"/>
       <stop offset="100%" stop-color="#05020C"/>
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#FFE6F4"/>
-      <stop offset="100%" stop-color="#B8FBFF"/>
     </linearGradient>
     <linearGradient id="horizonGlow" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FF2A85" stop-opacity="0"/>
@@ -32,16 +27,16 @@
     </linearGradient>
     <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="sunHalo" cx="50%" cy="62%" r="36%">
-      <stop offset="0%" stop-color="#FF7A45" stop-opacity="0.55"/>
-      <stop offset="55%" stop-color="#FF2A85" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#090418" stop-opacity="0"/>
+    <radialGradient id="sunHalo" cx="50%" cy="72%" r="32%">
+      <stop offset="0%" stop-color="#FF7A45" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#FF2A85" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#070214" stop-opacity="0"/>
     </radialGradient>
     <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge>
         <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
@@ -51,7 +46,7 @@
       <rect x="0" y="0" width="1200" height="400" rx="14"/>
     </clipPath>
     <clipPath id="sunClip">
-      <circle cx="600" cy="248" r="108"/>
+      <circle cx="600" cy="272" r="88"/>
     </clipPath>
   </defs>
 
@@ -61,23 +56,21 @@
     @keyframes swayLeft { 0%, 100% { transform: rotate(-1.6deg); } 50% { transform: rotate(1.8deg); } }
     @keyframes swayRight { 0%, 100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.8deg); } }
     @keyframes scanDown { 0% { transform: translateY(-90px); } 100% { transform: translateY(420px); } }
-    @keyframes glitchCyan { 0%, 88%, 100% { transform: translate(0px, 0px); opacity: 0.55; } 90% { transform: translate(-5px, -1px); opacity: 0.9; } 93% { transform: translate(4px, 1px); opacity: 0.7; } 96% { transform: translate(-2px, 0px); opacity: 0.85; } }
-    @keyframes glitchPink { 0%, 88%, 100% { transform: translate(0px, 0px); opacity: 0.65; } 90% { transform: translate(5px, 1px); opacity: 0.95; } 93% { transform: translate(-4px, -1px); opacity: 0.8; } 96% { transform: translate(2px, 0px); opacity: 0.85; } }
-    @keyframes gridMove { 0% { opacity: 0.2; stroke-dashoffset: 0; } 50% { opacity: 0.65; } 100% { opacity: 0.2; stroke-dashoffset: -44; } }
-    @keyframes pulseBar { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+    @keyframes glitchCyan { 0%, 91%, 100% { transform: translate(0px, 0px); opacity: 0; } 93% { transform: translate(-4px, -1px); opacity: 0.85; } 95% { transform: translate(3px, 1px); opacity: 0.7; } 97% { transform: translate(0px, 0px); opacity: 0; } }
+    @keyframes glitchPink { 0%, 91%, 100% { transform: translate(0px, 0px); opacity: 0; } 93% { transform: translate(4px, 1px); opacity: 0.9; } 95% { transform: translate(-3px, -1px); opacity: 0.75; } 97% { transform: translate(0px, 0px); opacity: 0; } }
+    @keyframes pulseBar { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
     .rec { animation: blink 1.2s infinite; }
     .palmL { transform-origin: 90px 286px; animation: swayLeft 5.8s ease-in-out infinite; }
     .palmR { transform-origin: 1110px 286px; animation: swayRight 6.4s ease-in-out infinite; }
     .clouds { animation: driftSlow 14s ease-in-out infinite; }
     .scanline { animation: scanDown 5.5s linear infinite; }
-    .gC { animation: glitchCyan 6s infinite; }
-    .gP { animation: glitchPink 6s infinite; }
-    .gridH { animation: gridMove 3.2s linear infinite; }
+    .gC { animation: glitchCyan 7s infinite; }
+    .gP { animation: glitchPink 7s infinite; }
     .pulse { animation: pulseBar 2.8s ease-in-out infinite; }
   </style>
 
   <g clip-path="url(#frameClip)">
-    <!-- Sky & Sun Halo -->
+    <!-- Sky & Lower Sun Halo -->
     <rect width="1200" height="292" fill="url(#sky)"/>
     <rect width="1200" height="320" fill="url(#sunHalo)"/>
 
@@ -96,26 +89,24 @@
     </g>
 
     <!-- Drifting Horizon Clouds -->
-    <g class="clouds" opacity="0.28" fill="#FF9AC6">
-      <rect x="130" y="136" width="150" height="7" rx="3.5"/>
-      <rect x="170" y="149" width="90" height="5" rx="2.5"/>
-      <rect x="890" y="128" width="170" height="8" rx="4"/>
-      <rect x="945" y="143" width="105" height="5" rx="2.5"/>
+    <g class="clouds" opacity="0.24" fill="#FF9AC6">
+      <rect x="130" y="138" width="150" height="7" rx="3.5"/>
+      <rect x="170" y="151" width="90" height="5" rx="2.5"/>
+      <rect x="890" y="130" width="170" height="8" rx="4"/>
+      <rect x="945" y="145" width="105" height="5" rx="2.5"/>
     </g>
 
-    <!-- Synthwave Sun with Horizon Slices -->
+    <!-- Lowered Synthwave Sun with Horizon Slices (clears headline completely) -->
     <g clip-path="url(#sunClip)">
-      <circle cx="600" cy="248" r="108" fill="url(#sun)"/>
-      <rect x="480" y="218" width="240" height="5" fill="#7B185A" opacity="0.85"/>
-      <rect x="480" y="232" width="240" height="7" fill="#63134D" opacity="0.88"/>
-      <rect x="480" y="248" width="240" height="9" fill="#4B0E40" opacity="0.9"/>
-      <rect x="480" y="266" width="240" height="12" fill="#320830" opacity="0.94"/>
-      <rect x="480" y="284" width="240" height="14" fill="#190428"/>
+      <circle cx="600" cy="272" r="88" fill="url(#sun)"/>
+      <rect x="500" y="242" width="200" height="4" fill="#7B185A" opacity="0.82"/>
+      <rect x="500" y="254" width="200" height="6" fill="#63134D" opacity="0.88"/>
+      <rect x="500" y="268" width="200" height="8" fill="#4B0E40" opacity="0.92"/>
+      <rect x="500" y="282" width="200" height="10" fill="#190428"/>
     </g>
 
     <!-- City Skyline Silhouette -->
     <path d="M0,290 L0,236 L26,236 L26,214 L54,214 L54,242 L84,242 L84,198 L108,198 L108,240 L146,240 L146,210 L176,210 L176,228 L208,228 L208,184 L236,184 L236,244 L274,244 L274,222 L310,222 L310,252 L352,252 L352,232 L386,232 L386,258 L428,258 L428,244 L466,244 L466,270 L734,270 L734,244 L774,244 L774,256 L812,256 L812,226 L852,226 L852,248 L890,248 L890,196 L922,196 L922,232 L958,232 L958,182 L988,182 L988,224 L1026,224 L1026,204 L1056,204 L1056,238 L1094,238 L1094,200 L1128,200 L1128,234 L1164,234 L1164,218 L1200,218 L1200,290 Z" fill="#140424"/>
-    <!-- Subtle Skyline Neon Window Dots -->
     <g fill="#00F0FF" opacity="0.55">
       <rect x="216" y="196" width="4" height="4"/>
       <rect x="224" y="208" width="4" height="4"/>
@@ -153,7 +144,6 @@
     <!-- Perspective Neon Highway Ground -->
     <rect x="0" y="288" width="1200" height="112" fill="url(#ground)"/>
     <rect x="0" y="286" width="1200" height="4" fill="url(#horizonGlow)" filter="url(#neonGlow)" class="pulse"/>
-    <!-- Vertical Perspective Rays -->
     <g stroke="#FF2A85" stroke-width="1.2" opacity="0.45">
       <line x1="600" y1="288" x2="600" y2="400"/>
       <line x1="560" y1="288" x2="430" y2="400"/>
@@ -165,7 +155,6 @@
       <line x1="720" y1="288" x2="1160" y2="400"/>
       <line x1="760" y1="288" x2="1380" y2="400"/>
     </g>
-    <!-- Animated Scrolling Horizontal Grid Lines -->
     <g stroke="#00F0FF" stroke-width="1.1" opacity="0.5">
       <line x1="0" y1="298" x2="1200" y2="298">
         <animate attributeName="y1" values="290;400" dur="2.6s" repeatCount="indefinite"/>
@@ -189,32 +178,34 @@
       </line>
     </g>
 
-    <!-- Subtle Dark Vignette Band Behind Typography for Maximum Contrast -->
-    <rect x="210" y="96" width="780" height="174" rx="18" fill="#090418" opacity="0.48"/>
+    <!-- High-Contrast Dark Glass Backdrop Behind Headline -->
+    <rect x="200" y="64" width="800" height="206" rx="16" fill="#090316" fill-opacity="0.72" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/>
 
-    <!-- Main Poster Headline with Subtle Chromatic Glitch -->
-    <text x="600" y="102" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="6" fill="#00F0FF">VICE DEV EDITION  //  PLAYER 01</text>
+    <!-- Eyebrow -->
+    <text x="600" y="96" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="6" fill="#00F0FF">VICE DEV EDITION  //  PLAYER 01</text>
 
-    <g font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="88" font-weight="900" letter-spacing="12" text-anchor="middle">
-      <text x="600" y="192" fill="#00F0FF" class="gC">RAHUL G</text>
-      <text x="600" y="192" fill="#FF2A85" class="gP" dx="3" dy="2">RAHUL G</text>
-      <text x="600" y="192" fill="url(#titleGrad)" filter="url(#neonGlow)">RAHUL G</text>
+    <!-- Razor-Sharp RAHUL G Title (NO blur smear, thick dark outline, crisp neon drop shadow) -->
+    <g font-family="'Segoe UI Black', 'Trebuchet MS', 'Arial Black', Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="14" text-anchor="middle">
+      <text x="603" y="180" fill="#FF2A85" opacity="0.9">RAHUL G</text>
+      <text x="598" y="177" fill="#00F0FF" class="gC">RAHUL G</text>
+      <text x="602" y="181" fill="#FF2A85" class="gP">RAHUL G</text>
+      <text x="600" y="178" fill="#FFFFFF" stroke="#080214" stroke-width="10" stroke-linejoin="round" paint-order="stroke fill">RAHUL G</text>
     </g>
 
-    <rect x="330" y="208" width="540" height="3" rx="1.5" fill="url(#horizonGlow)" class="pulse"/>
-    <text x="600" y="236" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">FULL-STACK  ·  EMBEDDED SYSTEMS  ·  EDGE AI</text>
-    <text x="600" y="262" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFC857">5x NATIONAL HACKATHON FINALIST  ·  ECE @ CHENNAI INSTITUTE OF TECHNOLOGY</text>
+    <rect x="310" y="198" width="580" height="3" rx="1.5" fill="url(#horizonGlow)" class="pulse"/>
+    <text x="600" y="226" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">FULL-STACK  ·  EMBEDDED SYSTEMS  ·  EDGE AI</text>
+    <text x="600" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFC857">5x NATIONAL HACKATHON FINALIST  ·  ECE @ CHENNAI INSTITUTE OF TECHNOLOGY</text>
 
     <!-- Bottom Cinema Caption Bar -->
-    <rect x="310" y="324" width="580" height="34" rx="6" fill="#0A0418" fill-opacity="0.78" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
+    <rect x="310" y="324" width="580" height="34" rx="6" fill="#0A0418" fill-opacity="0.82" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
     <text x="600" y="346" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFE6F4">JAVA  ·  TYPESCRIPT  ·  REACT  ·  NODE.JS  ·  ESP32  ·  MEDIAPIPE</text>
 
-    <!-- Moving Scanline Sweep -->
-    <rect class="scanline" x="0" y="0" width="1200" height="72" fill="url(#scan)"/>
+    <!-- Subtle Scanline Sweep -->
+    <rect class="scanline" x="0" y="0" width="1200" height="64" fill="url(#scan)"/>
 
     <!-- Cinema Letterbox Bars & Corner Camera HUD -->
-    <rect x="0" y="0" width="1200" height="28" fill="#05020A" fill-opacity="0.78"/>
-    <rect x="0" y="376" width="1200" height="24" fill="#05020A" fill-opacity="0.82"/>
+    <rect x="0" y="0" width="1200" height="28" fill="#05020A" fill-opacity="0.82"/>
+    <rect x="0" y="376" width="1200" height="24" fill="#05020A" fill-opacity="0.85"/>
     <g stroke="#00F0FF" stroke-width="2" fill="none" opacity="0.85">
       <path d="M18,56 L18,38 L46,38"/>
       <path d="M1182,56 L1182,38 L1154,38"/>
