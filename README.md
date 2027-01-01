@@ -82,6 +82,10 @@
 ### Live Telemetry · 2027 Season
 
 <p align="center">
+  <img alt="2027 Season Vice-City Contribution Grid" src="./assets/vice-edition/06-2027-contrib-grid.svg" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=radical&hide_border=true&starting_year=2027" alt="Rahul G 2027 Contribution Streak" width="72%" />
 </p>
 
