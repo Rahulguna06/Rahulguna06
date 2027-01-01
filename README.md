@@ -10,7 +10,7 @@
 </p>
 
 <p align="left">
-  I build end-to-end engineering systems spanning <strong>full-stack web applications</strong>, <strong>computer vision &amp; edge AI</strong>, and <strong>embedded hardware prototypes</strong>. Electronics &amp; Communication Engineering undergraduate at <strong>Chennai Institute of Technology</strong> and <strong>5× National Hackathon Finalist</strong>.
+  I build end-to-end engineering systems spanning <strong>full-stack web applications</strong>, <strong>computer vision &amp; edge AI</strong>, and <strong>embedded hardware prototypes</strong>. Electronics &amp; Communication Engineering undergraduate and <strong>5× National Hackathon Finalist</strong>.
 </p>
 
 <p align="center">
