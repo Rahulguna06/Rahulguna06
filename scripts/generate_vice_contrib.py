@@ -10,6 +10,7 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 OUT_PATH = os.environ.get("OUT_PATH", "assets/vice-edition/06-2027-contrib-grid.svg")
 
 COLORS = ["#1B1033", "#5E1D75", "#B51F75", "#FF2A85", "#00F0FF"]
+MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
 def fetch_calendar():
@@ -66,16 +67,72 @@ def level_for(count):
     return 4
 
 
-def build_svg(counts, total):
+def fmt_short(iso_date):
+    d = datetime.date.fromisoformat(iso_date)
+    return f"{MONTH_NAMES[d.month - 1].upper()} {d.day}"
+
+
+def compute_stats(counts):
     start = datetime.date(YEAR, 1, 1)
     end = datetime.date(YEAR, 12, 31)
-    sun_offset = (start.weekday() + 1) % 7  # Sun=0 .. Sat=6
+    total = sum(counts.values())
+    days_in_year = (end - start).days + 1
 
-    ox, oy = 76, 80
+    now_date = datetime.datetime.now(datetime.timezone.utc).date()
+    ref_date = max(start, min(end, now_date))
+    today_cnt = counts.get(ref_date.isoformat(), 0)
+    today_lbl = fmt_short(ref_date.isoformat())
+
+    active_days = sum(1 for c in counts.values() if c > 0)
+
+    best_cnt = 0
+    best_lbl = "NONE"
+    for dt, c in sorted(counts.items()):
+        if c > best_cnt:
+            best_cnt = c
+            best_lbl = fmt_short(dt)
+
+    streak = 0
+    cur = ref_date
+    if counts.get(cur.isoformat(), 0) == 0 and cur > start:
+        cur -= datetime.timedelta(days=1)
+    while cur >= start and counts.get(cur.isoformat(), 0) > 0:
+        streak += 1
+        cur -= datetime.timedelta(days=1)
+
+    monthly = {}
+    for dt, c in counts.items():
+        if c > 0:
+            m = datetime.date.fromisoformat(dt).month
+            monthly[m] = monthly.get(m, 0) + c
+    if monthly:
+        monthly_text = " · ".join(f"{MONTH_NAMES[m - 1].upper()} {monthly[m]}" for m in sorted(monthly))
+    else:
+        monthly_text = "NO CONTRIBUTIONS YET"
+
+    return {
+        "total": total,
+        "days_in_year": days_in_year,
+        "today_cnt": today_cnt,
+        "today_lbl": today_lbl,
+        "active_days": active_days,
+        "best_cnt": best_cnt,
+        "best_lbl": best_lbl,
+        "streak": streak,
+        "monthly_text": monthly_text,
+    }
+
+
+def build_svg(counts):
+    start = datetime.date(YEAR, 1, 1)
+    end = datetime.date(YEAR, 12, 31)
+    sun_offset = (start.weekday() + 1) % 7
+    st = compute_stats(counts)
+
+    ox, oy = 76, 158
     cell, gap = 16, 4
     step = cell + gap
 
-    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     month_labels = []
     for m in range(1, 13):
         d = datetime.date(YEAR, m, 1)
@@ -83,8 +140,8 @@ def build_svg(counts, total):
         col = (doy + sun_offset) // 7
         mx = ox + col * step
         month_labels.append(
-            f'<text x="{mx}" y="{oy - 12}" font-family="Consolas, monospace" font-size="11.5" '
-            f'font-weight="700" fill="#C9BCE3">{months[m - 1]}</text>'
+            f'<text x="{mx}" y="{oy - 10}" font-family="Consolas, monospace" font-size="11.5" '
+            f'font-weight="700" fill="#C9BCE3">{MONTH_NAMES[m - 1]}</text>'
         )
 
     day_labels = []
@@ -109,9 +166,7 @@ def build_svg(counts, total):
         tip = escape(f"{cur.isoformat()}: {cnt} contribution{'s' if cnt != 1 else ''}")
         extra = ""
         if lvl == 4:
-            extra = (
-                ' stroke="#FFC857" stroke-width="1.2" class="peak"'
-            )
+            extra = ' stroke="#FFC857" stroke-width="1.3" class="peak"'
         elif lvl == 0:
             extra = ' stroke="#2A174A" stroke-width="0.6"'
         rects.append(
@@ -121,14 +176,16 @@ def build_svg(counts, total):
         cur += datetime.timedelta(days=1)
 
     legend_x = 964
-    legend_y = 232
+    legend_y = 312
     legend_boxes = "".join(
         f'<rect x="{legend_x + 42 + i * 20}" y="{legend_y - 11}" width="13" height="13" rx="3" fill="{c}"/>'
         for i, c in enumerate(COLORS)
     )
 
     updated = datetime.datetime.now(datetime.timezone.utc).strftime("%b %d, %Y %H:%M UTC")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="{USER} {YEAR} Vice-City Contribution Grid">
+    streak_unit = "DAY" if st["streak"] == 1 else "DAYS"
+    kpi_y = 58
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-label="{USER} {YEAR} Vice-City Contribution Grid — {st["total"]} contributions">
   <defs>
     <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090316"/>
@@ -140,27 +197,50 @@ def build_svg(counts, total):
       <stop offset="50%" stop-color="#00F0FF"/>
       <stop offset="100%" stop-color="#FFC857"/>
     </linearGradient>
-    <clipPath id="vclip"><rect x="0" y="0" width="1200" height="258" rx="14"/></clipPath>
+    <clipPath id="vclip"><rect x="0" y="0" width="1200" height="332" rx="14"/></clipPath>
   </defs>
   <style>
     @keyframes peakGlow {{ 0%, 100% {{ opacity: 0.92; }} 50% {{ opacity: 1; stroke: #00F0FF; }} }}
     .peak {{ animation: peakGlow 2.4s ease-in-out infinite; }}
   </style>
   <g clip-path="url(#vclip)">
-    <rect width="1200" height="258" fill="url(#vbg)"/>
-    <rect x="0" y="0" width="1200" height="44" fill="#060210" fill-opacity="0.82"/>
+    <rect width="1200" height="332" fill="url(#vbg)"/>
+    <rect x="0" y="0" width="1200" height="44" fill="#060210" fill-opacity="0.84"/>
     <rect x="0" y="43" width="1200" height="2" fill="url(#vline)"/>
     <circle cx="28" cy="22" r="5" fill="#FF2A85" class="peak"/>
     <text x="44" y="27" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#FFFFFF">{YEAR} SEASON // VICE-CITY CONTRIBUTION GRID</text>
-    <text x="1170" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6" fill="#00F0FF">{total} CONTRIBUTIONS IN {YEAR}</text>
+    <text x="1170" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FFC857">FRESH START: JAN 1, {YEAR}</text>
+
+    <!-- 4 Prominent KPI Tiles -->
+    <rect x="44" y="{kpi_y}" width="266" height="68" rx="9" fill="#0E0520" stroke="#00F0FF" stroke-opacity="0.65" stroke-width="1.3"/>
+    <text x="64" y="{kpi_y + 22}" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#00F0FF">TOTAL {YEAR}</text>
+    <text x="64" y="{kpi_y + 55}" font-family="'Segoe UI Black', 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">{st["total"]}</text>
+    <text x="172" y="{kpi_y + 52}" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#90E0EF">CONTRIBUTIONS</text>
+
+    <rect x="326" y="{kpi_y}" width="266" height="68" rx="9" fill="#0E0520" stroke="#FFC857" stroke-opacity="0.65" stroke-width="1.3"/>
+    <text x="346" y="{kpi_y + 22}" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FFC857">TODAY · {escape(st["today_lbl"])}</text>
+    <text x="346" y="{kpi_y + 55}" font-family="'Segoe UI Black', 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">{st["today_cnt"]}</text>
+    <text x="454" y="{kpi_y + 52}" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFE066">COMMITS &amp; PRs</text>
+
+    <rect x="608" y="{kpi_y}" width="266" height="68" rx="9" fill="#0E0520" stroke="#FF2A85" stroke-opacity="0.65" stroke-width="1.3"/>
+    <text x="628" y="{kpi_y + 22}" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#FF79B0">BEST DAY · {escape(st["best_lbl"])}</text>
+    <text x="628" y="{kpi_y + 55}" font-family="'Segoe UI Black', 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">{st["best_cnt"]}</text>
+    <text x="736" y="{kpi_y + 52}" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB3C6">SINGLE-DAY PEAK</text>
+
+    <rect x="890" y="{kpi_y}" width="266" height="68" rx="9" fill="#0E0520" stroke="#00F5D4" stroke-opacity="0.65" stroke-width="1.3"/>
+    <text x="910" y="{kpi_y + 22}" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#00F5D4">ACTIVE DAYS ({YEAR})</text>
+    <text x="910" y="{kpi_y + 55}" font-family="'Segoe UI Black', 'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">{st["active_days"]}</text>
+    <text x="984" y="{kpi_y + 52}" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#80FFDB">/ {st["days_in_year"]} · {st["streak"]} {streak_unit}</text>
+
     {"".join(month_labels)}
     {"".join(day_labels)}
     {"".join(rects)}
-    <text x="76" y="{legend_y}" font-family="Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#9E8DC2">FRESH START: JAN 1, {YEAR}  ·  AUTO-UPDATED DAILY  ·  {escape(updated)}</text>
+
+    <text x="76" y="{legend_y}" font-family="Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#C9BCE3">MONTHLY: {escape(st["monthly_text"])}  ·  UPDATED {escape(updated)}</text>
     <text x="{legend_x}" y="{legend_y}" font-family="Consolas, monospace" font-size="10.5" fill="#9E8DC2">Less</text>
     {legend_boxes}
     <text x="{legend_x + 150}" y="{legend_y}" font-family="Consolas, monospace" font-size="10.5" fill="#9E8DC2">More</text>
-    <rect x="0.75" y="0.75" width="1198.5" height="256.5" rx="13.5" fill="none" stroke="url(#vline)" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="330.5" rx="13.5" fill="none" stroke="url(#vline)" stroke-width="1.5"/>
   </g>
 </svg>
 '''
@@ -172,11 +252,10 @@ def main():
     for w in cal["weeks"]:
         for d in w["contributionDays"]:
             counts[d["date"]] = d["contributionCount"]
-    total = sum(counts.values())
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:
-        f.write(build_svg(counts, total))
-    print(f"Wrote {OUT_PATH}: {total} contributions in {YEAR}")
+        f.write(build_svg(counts))
+    print(f"Wrote {OUT_PATH}: {sum(counts.values())} contributions in {YEAR}")
 
 
 if __name__ == "__main__":
