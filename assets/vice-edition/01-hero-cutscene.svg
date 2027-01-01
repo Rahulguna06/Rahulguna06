@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Rahul G — Full-Stack Software, Embedded Systems and Edge AI">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090418"/>
+      <stop offset="32%" stop-color="#220A3A"/>
+      <stop offset="56%" stop-color="#7B185A"/>
+      <stop offset="72%" stop-color="#E62E7A"/>
+      <stop offset="86%" stop-color="#FF7A45"/>
+      <stop offset="100%" stop-color="#FFC857"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="45%" stop-color="#FF9F43"/>
+      <stop offset="100%" stop-color="#FF2A85"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#190428"/>
+      <stop offset="45%" stop-color="#0C031B"/>
+      <stop offset="100%" stop-color="#05020C"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FFE6F4"/>
+      <stop offset="100%" stop-color="#B8FBFF"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FF2A85"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="75%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#FF7A45" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FF2A85" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090418" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="400" rx="14"/>
+    </clipPath>
+    <clipPath id="sunClip">
+      <circle cx="600" cy="248" r="108"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+    @keyframes driftSlow { 0% { transform: translateX(0px); } 50% { transform: translateX(12px); } 100% { transform: translateX(0px); } }
+    @keyframes swayLeft { 0%, 100% { transform: rotate(-1.6deg); } 50% { transform: rotate(1.8deg); } }
+    @keyframes swayRight { 0%, 100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.8deg); } }
+    @keyframes scanDown { 0% { transform: translateY(-90px); } 100% { transform: translateY(420px); } }
+    @keyframes glitchCyan { 0%, 88%, 100% { transform: translate(0px, 0px); opacity: 0.55; } 90% { transform: translate(-5px, -1px); opacity: 0.9; } 93% { transform: translate(4px, 1px); opacity: 0.7; } 96% { transform: translate(-2px, 0px); opacity: 0.85; } }
+    @keyframes glitchPink { 0%, 88%, 100% { transform: translate(0px, 0px); opacity: 0.65; } 90% { transform: translate(5px, 1px); opacity: 0.95; } 93% { transform: translate(-4px, -1px); opacity: 0.8; } 96% { transform: translate(2px, 0px); opacity: 0.85; } }
+    @keyframes gridMove { 0% { opacity: 0.2; stroke-dashoffset: 0; } 50% { opacity: 0.65; } 100% { opacity: 0.2; stroke-dashoffset: -44; } }
+    @keyframes pulseBar { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+    .rec { animation: blink 1.2s infinite; }
+    .palmL { transform-origin: 90px 286px; animation: swayLeft 5.8s ease-in-out infinite; }
+    .palmR { transform-origin: 1110px 286px; animation: swayRight 6.4s ease-in-out infinite; }
+    .clouds { animation: driftSlow 14s ease-in-out infinite; }
+    .scanline { animation: scanDown 5.5s linear infinite; }
+    .gC { animation: glitchCyan 6s infinite; }
+    .gP { animation: glitchPink 6s infinite; }
+    .gridH { animation: gridMove 3.2s linear infinite; }
+    .pulse { animation: pulseBar 2.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky & Sun Halo -->
+    <rect width="1200" height="292" fill="url(#sky)"/>
+    <rect width="1200" height="320" fill="url(#sunHalo)"/>
+
+    <!-- Twinkling Stars -->
+    <g fill="#FFF5FA">
+      <circle cx="95" cy="48" r="1.4" opacity="0.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="182" cy="84" r="1.1" opacity="0.7"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="274" cy="40" r="1.5" opacity="0.85"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="388" cy="72" r="1.2" opacity="0.65"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.8s" repeatCount="indefinite"/></circle>
+      <circle cx="496" cy="36" r="1.1" opacity="0.8"/>
+      <circle cx="712" cy="38" r="1.3" opacity="0.75"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="820" cy="68" r="1.5" opacity="0.85"><animate attributeName="opacity" values="1;0.2;1" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="934" cy="44" r="1.2" opacity="0.7"/>
+      <circle cx="1028" cy="82" r="1.4" opacity="0.9"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="1116" cy="54" r="1.1" opacity="0.75"/>
+    </g>
+
+    <!-- Drifting Horizon Clouds -->
+    <g class="clouds" opacity="0.28" fill="#FF9AC6">
+      <rect x="130" y="136" width="150" height="7" rx="3.5"/>
+      <rect x="170" y="149" width="90" height="5" rx="2.5"/>
+      <rect x="890" y="128" width="170" height="8" rx="4"/>
+      <rect x="945" y="143" width="105" height="5" rx="2.5"/>
+    </g>
+
+    <!-- Synthwave Sun with Horizon Slices -->
+    <g clip-path="url(#sunClip)">
+      <circle cx="600" cy="248" r="108" fill="url(#sun)"/>
+      <rect x="480" y="218" width="240" height="5" fill="#7B185A" opacity="0.85"/>
+      <rect x="480" y="232" width="240" height="7" fill="#63134D" opacity="0.88"/>
+      <rect x="480" y="248" width="240" height="9" fill="#4B0E40" opacity="0.9"/>
+      <rect x="480" y="266" width="240" height="12" fill="#320830" opacity="0.94"/>
+      <rect x="480" y="284" width="240" height="14" fill="#190428"/>
+    </g>
+
+    <!-- City Skyline Silhouette -->
+    <path d="M0,290 L0,236 L26,236 L26,214 L54,214 L54,242 L84,242 L84,198 L108,198 L108,240 L146,240 L146,210 L176,210 L176,228 L208,228 L208,184 L236,184 L236,244 L274,244 L274,222 L310,222 L310,252 L352,252 L352,232 L386,232 L386,258 L428,258 L428,244 L466,244 L466,270 L734,270 L734,244 L774,244 L774,256 L812,256 L812,226 L852,226 L852,248 L890,248 L890,196 L922,196 L922,232 L958,232 L958,182 L988,182 L988,224 L1026,224 L1026,204 L1056,204 L1056,238 L1094,238 L1094,200 L1128,200 L1128,234 L1164,234 L1164,218 L1200,218 L1200,290 Z" fill="#140424"/>
+    <!-- Subtle Skyline Neon Window Dots -->
+    <g fill="#00F0FF" opacity="0.55">
+      <rect x="216" y="196" width="4" height="4"/>
+      <rect x="224" y="208" width="4" height="4"/>
+      <rect x="92" y="210" width="4" height="4"/>
+      <rect x="966" y="194" width="4" height="4"/>
+      <rect x="976" y="206" width="4" height="4"/>
+      <rect x="1104" y="214" width="4" height="4"/>
+    </g>
+    <g fill="#FF2A85" opacity="0.65">
+      <rect x="224" y="196" width="4" height="4"/>
+      <rect x="156" y="220" width="4" height="4"/>
+      <rect x="898" y="208" width="4" height="4"/>
+      <rect x="908" y="218" width="4" height="4"/>
+      <rect x="1036" y="216" width="4" height="4"/>
+    </g>
+
+    <!-- Twin Swaying Palm Silhouettes -->
+    <g class="palmL" fill="#0B0216">
+      <path d="M88,292 C92,238 82,190 66,142 L75,140 C93,188 104,238 100,292 Z"/>
+      <path d="M70,144 C42,126 16,130 -6,154 C18,144 42,142 66,152 Z"/>
+      <path d="M72,140 C48,108 18,100 -4,116 C20,114 46,120 68,144 Z"/>
+      <path d="M74,142 C86,108 118,98 148,112 C120,112 96,120 78,146 Z"/>
+      <path d="M74,146 C106,130 138,136 162,162 C132,148 104,146 76,154 Z"/>
+      <path d="M68,148 C48,162 34,182 28,208 C42,184 54,168 72,154 Z"/>
+    </g>
+    <g class="palmR" fill="#0B0216">
+      <path d="M1112,292 C1108,238 1118,190 1134,142 L1125,140 C1107,188 1096,238 1100,292 Z"/>
+      <path d="M1130,144 C1158,126 1184,130 1206,154 C1182,144 1158,142 1134,152 Z"/>
+      <path d="M1128,140 C1152,108 1182,100 1204,116 C1180,114 1154,120 1132,144 Z"/>
+      <path d="M1126,142 C1114,108 1082,98 1052,112 C1080,112 1104,120 1122,146 Z"/>
+      <path d="M1126,146 C1094,130 1062,136 1038,162 C1068,148 1096,146 1124,154 Z"/>
+      <path d="M1132,148 C1152,162 1166,182 1172,208 C1158,184 1146,168 1128,154 Z"/>
+    </g>
+
+    <!-- Perspective Neon Highway Ground -->
+    <rect x="0" y="288" width="1200" height="112" fill="url(#ground)"/>
+    <rect x="0" y="286" width="1200" height="4" fill="url(#horizonGlow)" filter="url(#neonGlow)" class="pulse"/>
+    <!-- Vertical Perspective Rays -->
+    <g stroke="#FF2A85" stroke-width="1.2" opacity="0.45">
+      <line x1="600" y1="288" x2="600" y2="400"/>
+      <line x1="560" y1="288" x2="430" y2="400"/>
+      <line x1="520" y1="288" x2="250" y2="400"/>
+      <line x1="480" y1="288" x2="40" y2="400"/>
+      <line x1="440" y1="288" x2="-180" y2="400"/>
+      <line x1="640" y1="288" x2="770" y2="400"/>
+      <line x1="680" y1="288" x2="950" y2="400"/>
+      <line x1="720" y1="288" x2="1160" y2="400"/>
+      <line x1="760" y1="288" x2="1380" y2="400"/>
+    </g>
+    <!-- Animated Scrolling Horizontal Grid Lines -->
+    <g stroke="#00F0FF" stroke-width="1.1" opacity="0.5">
+      <line x1="0" y1="298" x2="1200" y2="298">
+        <animate attributeName="y1" values="290;400" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="290;400" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.75;0.2" dur="2.6s" repeatCount="indefinite"/>
+      </line>
+      <line x1="0" y1="322" x2="1200" y2="322">
+        <animate attributeName="y1" values="290;400" dur="2.6s" begin="-0.65s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="290;400" dur="2.6s" begin="-0.65s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.75;0.2" dur="2.6s" begin="-0.65s" repeatCount="indefinite"/>
+      </line>
+      <line x1="0" y1="348" x2="1200" y2="348">
+        <animate attributeName="y1" values="290;400" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="290;400" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.75;0.2" dur="2.6s" begin="-1.3s" repeatCount="indefinite"/>
+      </line>
+      <line x1="0" y1="376" x2="1200" y2="376">
+        <animate attributeName="y1" values="290;400" dur="2.6s" begin="-1.95s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="290;400" dur="2.6s" begin="-1.95s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.15;0.75;0.2" dur="2.6s" begin="-1.95s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <!-- Subtle Dark Vignette Band Behind Typography for Maximum Contrast -->
+    <rect x="210" y="96" width="780" height="174" rx="18" fill="#090418" opacity="0.48"/>
+
+    <!-- Main Poster Headline with Subtle Chromatic Glitch -->
+    <text x="600" y="102" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="6" fill="#00F0FF">VICE DEV EDITION  //  PLAYER 01</text>
+
+    <g font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="88" font-weight="900" letter-spacing="12" text-anchor="middle">
+      <text x="600" y="192" fill="#00F0FF" class="gC">RAHUL G</text>
+      <text x="600" y="192" fill="#FF2A85" class="gP" dx="3" dy="2">RAHUL G</text>
+      <text x="600" y="192" fill="url(#titleGrad)" filter="url(#neonGlow)">RAHUL G</text>
+    </g>
+
+    <rect x="330" y="208" width="540" height="3" rx="1.5" fill="url(#horizonGlow)" class="pulse"/>
+    <text x="600" y="236" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">FULL-STACK  ·  EMBEDDED SYSTEMS  ·  EDGE AI</text>
+    <text x="600" y="262" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFC857">5x NATIONAL HACKATHON FINALIST  ·  ECE @ CHENNAI INSTITUTE OF TECHNOLOGY</text>
+
+    <!-- Bottom Cinema Caption Bar -->
+    <rect x="310" y="324" width="580" height="34" rx="6" fill="#0A0418" fill-opacity="0.78" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="600" y="346" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFE6F4">JAVA  ·  TYPESCRIPT  ·  REACT  ·  NODE.JS  ·  ESP32  ·  MEDIAPIPE</text>
+
+    <!-- Moving Scanline Sweep -->
+    <rect class="scanline" x="0" y="0" width="1200" height="72" fill="url(#scan)"/>
+
+    <!-- Cinema Letterbox Bars & Corner Camera HUD -->
+    <rect x="0" y="0" width="1200" height="28" fill="#05020A" fill-opacity="0.78"/>
+    <rect x="0" y="376" width="1200" height="24" fill="#05020A" fill-opacity="0.82"/>
+    <g stroke="#00F0FF" stroke-width="2" fill="none" opacity="0.85">
+      <path d="M18,56 L18,38 L46,38"/>
+      <path d="M1182,56 L1182,38 L1154,38"/>
+      <path d="M18,348 L18,366 L46,366"/>
+      <path d="M1182,348 L1182,366 L1154,366"/>
+    </g>
+    <circle cx="34" cy="14" r="5" fill="#FF2A5F" class="rec"/>
+    <text x="48" y="19" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#FFFFFF">REC</text>
+    <text x="98" y="19" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#FF9AC6">REEL 01 // INTRO CUTSCENE</text>
+    <text x="1168" y="19" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#00F0FF">LOC: CHENNAI, IN  ·  60FPS</text>
+    <text x="32" y="392" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#B8A6D9">@RAHULGUNA06  ·  PORTFOLIO.REEL.2027</text>
+    <text x="1168" y="392" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#FFC857">STATUS: BUILDING &amp; OPEN TO COLLABORATE</text>
+
+    <!-- Crisp Outer Frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="13.5" fill="none" stroke="url(#horizonGlow)" stroke-width="1.5"/>
+  </g>
+</svg>
