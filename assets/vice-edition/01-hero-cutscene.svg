@@ -194,7 +194,7 @@
 
     <rect x="310" y="198" width="580" height="3" rx="1.5" fill="url(#horizonGlow)" class="pulse"/>
     <text x="600" y="226" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">FULL-STACK  ·  EMBEDDED SYSTEMS  ·  EDGE AI</text>
-    <text x="600" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFC857">5x NATIONAL HACKATHON FINALIST  ·  ECE @ CHENNAI INSTITUTE OF TECHNOLOGY</text>
+    <text x="600" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#FFC857">5x NATIONAL HACKATHON FINALIST  ·  ECE UNDERGRADUATE</text>
 
     <!-- Bottom Cinema Caption Bar -->
     <rect x="310" y="324" width="580" height="34" rx="6" fill="#0A0418" fill-opacity="0.82" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
