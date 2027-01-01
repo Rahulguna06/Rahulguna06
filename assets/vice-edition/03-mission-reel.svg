@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Featured Missions and Engineering Projects">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080316"/>
+      <stop offset="50%" stop-color="#190730"/>
+      <stop offset="100%" stop-color="#2D093A"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#7B2CBF"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#00B8FF"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFC857"/>
+      <stop offset="100%" stop-color="#FF2A85"/>
+    </linearGradient>
+    <clipPath id="clip3">
+      <rect x="0" y="0" width="1200" height="320" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blinkStar { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @keyframes activeBorder {
+      0%, 24% { stroke-opacity: 1; }
+      25%, 100% { stroke-opacity: 0.25; }
+    }
+    .st { animation: blinkStar 2.2s ease-in-out infinite; }
+    .c1 { animation: activeBorder 8s infinite; }
+    .c2 { animation: activeBorder 8s -6s infinite; }
+    .c3 { animation: activeBorder 8s -4s infinite; }
+    .c4 { animation: activeBorder 8s -2s infinite; }
+  </style>
+
+  <g clip-path="url(#clip3)">
+    <rect width="1200" height="320" fill="url(#bg3)"/>
+
+    <!-- Header -->
+    <rect x="0" y="0" width="1200" height="44" fill="#060210" fill-opacity="0.78"/>
+    <rect x="0" y="43" width="1200" height="1.5" fill="#FF2A85" opacity="0.5"/>
+    <text x="30" y="27" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.8" fill="#FFFFFF">REEL 03 // FEATURED MISSIONS (CASE FILES)</text>
+    <text x="1170" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2" fill="#00F0FF">SELECT: [04 / 04 ACTIVE]</text>
+
+    <!-- Mission 01: ROSATOM -->
+    <rect x="30" y="66" width="558" height="106" rx="10" fill="#100622" fill-opacity="0.92" stroke="#00F0FF" stroke-width="2" class="c1"/>
+    <rect x="30" y="66" width="8" height="106" rx="4" fill="url(#accent1)"/>
+    <text x="54" y="92" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#00F0FF">MISSION 01  //  DIGITAL TWIN</text>
+    <text x="568" y="92" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#FFC857" class="st">★★★★★</text>
+    <text x="54" y="119" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">ROSATOM 220 kV ZDOP</text>
+    <text x="54" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#C9BCE3">3D smart-grid protection twin · 80 km corridor · 286/286 dependability</text>
+    <text x="54" y="160" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#90E0EF">TYPESCRIPT · REACT · THREE.JS · RECHARTS · 59.84 ms CLEARING</text>
+
+    <!-- Mission 02: GestureHome -->
+    <rect x="612" y="66" width="558" height="106" rx="10" fill="#100622" fill-opacity="0.92" stroke="#FF2A85" stroke-width="2" class="c2"/>
+    <rect x="612" y="66" width="8" height="106" rx="4" fill="url(#accent2)"/>
+    <text x="636" y="92" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#FF79B0">MISSION 02  //  COMPUTER VISION</text>
+    <text x="1150" y="92" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#FFC857" class="st">★★★★★</text>
+    <text x="636" y="119" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">GestureHome</text>
+    <text x="636" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#C9BCE3">Contactless smart-home hub · 21 3D landmarks · 9 gestures + ML Studio</text>
+    <text x="636" y="160" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#FFB3C6">TYPESCRIPT · REACT 19 · MEDIAPIPE · PYTHON · MIT</text>
+
+    <!-- Mission 03: devforge-kit -->
+    <rect x="30" y="192" width="558" height="106" rx="10" fill="#100622" fill-opacity="0.92" stroke="#00F5D4" stroke-width="2" class="c3"/>
+    <rect x="30" y="192" width="8" height="106" rx="4" fill="url(#accent3)"/>
+    <text x="54" y="218" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#00F5D4">MISSION 03  //  DEV TOOLKIT</text>
+    <text x="568" y="218" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#FFC857" class="st">★★★★☆</text>
+    <text x="54" y="245" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">devforge-kit v1.1.0</text>
+    <text x="54" y="266" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#C9BCE3">Zero-dependency ES module lib, CLI &amp; web app · 33+ tools · CI green</text>
+    <text x="54" y="286" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#80FFDB">JAVASCRIPT · NODE.JS 20+ · 52 TESTS · MIT</text>
+
+    <!-- Mission 04: leetcode-solutions -->
+    <rect x="612" y="192" width="558" height="106" rx="10" fill="#100622" fill-opacity="0.92" stroke="#FFC857" stroke-width="2" class="c4"/>
+    <rect x="612" y="192" width="8" height="106" rx="4" fill="url(#accent4)"/>
+    <text x="636" y="218" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#FFC857">MISSION 04  //  DSA ARCHIVE</text>
+    <text x="1150" y="218" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#FFC857" class="st">★★★★★</text>
+    <text x="636" y="245" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">leetcode-solutions</text>
+    <text x="636" y="266" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#C9BCE3">Verbatim Java solutions #1–#58 with walkthroughs &amp; complexity notes</text>
+    <text x="636" y="286" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#FFE066">JAVA 100% · 26 MERGED PRs · 100 SOLVED ON LEETCODE</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.5" fill="none" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1.5"/>
+  </g>
+</svg>
