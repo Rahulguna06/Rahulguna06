@@ -40,8 +40,6 @@
 
   <g clip-path="url(#clip)">
     <rect width="1200" height="260" fill="url(#bg)"/>
-
-    <!-- Subtle Dot Grid -->
     <g fill="#FF2A85" opacity="0.12">
       <circle cx="40" cy="40" r="1.5"/><circle cx="120" cy="40" r="1.5"/><circle cx="200" cy="40" r="1.5"/>
       <circle cx="280" cy="40" r="1.5"/><circle cx="360" cy="40" r="1.5"/><circle cx="440" cy="40" r="1.5"/>
@@ -50,14 +48,12 @@
       <circle cx="1000" cy="40" r="1.5"/><circle cx="1080" cy="40" r="1.5"/><circle cx="1160" cy="40" r="1.5"/>
     </g>
 
-    <!-- Header Bar -->
     <rect x="0" y="0" width="1200" height="44" fill="#070212" fill-opacity="0.72"/>
     <rect x="0" y="43" width="1200" height="1.5" fill="#00F0FF" opacity="0.45"/>
     <circle cx="28" cy="22" r="5" fill="#00F0FF" class="pl"/>
     <text x="44" y="27" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.8" fill="#FFFFFF">REEL 02 // CHARACTER STATS &amp; LOADOUT</text>
-    <text x="1168" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2" fill="#FF9AC6">VERIFIED LIVE · JAN 2027</text>
+    <text x="1168" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2" fill="#FF9AC6">AUTO-SYNCED LIVE · JAN 2027</text>
 
-    <!-- Card 1: LeetCode -->
     <rect x="30" y="68" width="268" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#FF2A85" stroke-opacity="0.6" stroke-width="1.4"/>
     <text x="50" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#FF79B0">LEETCODE ARSENAL</text>
     <text x="50" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">100</text>
@@ -69,19 +65,17 @@
     </rect>
     <text x="50" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">58 VERBATIM JAVA IN REPO</text>
 
-    <!-- Card 2: GitHub XP -->
     <rect x="320" y="68" width="268" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.4"/>
     <text x="340" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#00F0FF">GITHUB XP</text>
-    <text x="340" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">314</text>
-    <text x="424" y="134" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#00F5D4">CONTRIBS</text>
-    <text x="340" y="160" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#C9BCE3">26 MERGED PRs · 5 REPOS</text>
+    <text x="340" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">330</text>
+    <text x="430" y="134" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#00F5D4">CONTRIBS</text>
+    <text x="340" y="160" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#C9BCE3">39 MERGED PRs · 5 REPOS</text>
     <rect x="340" y="176" width="228" height="10" rx="5" fill="#122B3B"/>
     <rect x="340" y="176" width="0" height="10" rx="5" fill="url(#barCyan)">
-      <animate attributeName="width" values="0;188;188" keyTimes="0;0.4;1" dur="4.2s" fill="freeze"/>
+      <animate attributeName="width" values="0;150;150" keyTimes="0;0.4;1" dur="4.2s" fill="freeze"/>
     </rect>
-    <text x="340" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">100 ON JAN 1, 2027</text>
+    <text x="340" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">116 IN 2027 SEASON</text>
 
-    <!-- Card 3: Achievements -->
     <rect x="610" y="68" width="268" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#FFC857" stroke-opacity="0.65" stroke-width="1.4"/>
     <text x="630" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#FFC857">ACHIEVEMENTS</text>
     <text x="630" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">3</text>
@@ -93,7 +87,6 @@
     </rect>
     <text x="630" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">QUICKDRAW · BRONZE SHARK</text>
 
-    <!-- Card 4: Hackathons -->
     <rect x="900" y="68" width="270" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#B565FF" stroke-opacity="0.65" stroke-width="1.4"/>
     <text x="920" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#C792FF">HACKATHON RANK</text>
     <text x="920" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">5×</text>
@@ -105,13 +98,11 @@
     </rect>
     <text x="920" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">FULL-STACK · EDGE AI · IOT</text>
 
-    <!-- Bottom Ticker -->
     <rect x="30" y="224" width="1140" height="22" rx="4" fill="#070212" fill-opacity="0.72"/>
     <text x="48" y="239" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#00F0FF">ACTIVE BUILDER:</text>
     <text x="176" y="239" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#E3D9F5">JAVA · TYPESCRIPT · REACT 19 · NODE.JS · THREE.JS · MEDIAPIPE · ESP32-S3 · TFLITE MICRO</text>
     <text x="1154" y="239" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#FFC857" class="pl">● ONLINE</text>
 
-    <!-- Moving Gloss Beam -->
     <rect class="sw" x="0" y="44" width="220" height="216" fill="url(#sweep)"/>
     <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="13.5" fill="none" stroke="#FF2A85" stroke-opacity="0.55" stroke-width="1.5"/>
   </g>
