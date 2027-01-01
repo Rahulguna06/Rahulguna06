@@ -1,24 +1,27 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Rahul G — Full-Stack Software, Embedded Systems & Edge AI" src="./assets/hero-dark.svg" width="100%" />
-</picture>
+<p align="center">
+  <img alt="Rahul G — Vice Dev Edition Intro Cutscene" src="./assets/vice-edition/01-hero-cutscene.svg" width="100%" />
+</p>
 
-<br />
-
-<p align="left">
-  I build end-to-end engineering systems spanning <strong>full-stack web applications</strong>, <strong>computer vision &amp; edge AI</strong>, and <strong>embedded hardware prototypes</strong>. Electronics &amp; Communication Engineering undergraduate at Chennai Institute of Technology and <strong>5× National Hackathon Finalist</strong>.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahul-g-012a36310/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF2A85?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B041B" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/rahulg_06/"><img src="https://img.shields.io/badge/LEETCODE-100%20SOLVED-FFC857?style=for-the-badge&logo=leetcode&logoColor=111111&labelColor=0B041B" alt="LeetCode" /></a>
+  <a href="mailto:rahullatha2006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-RAHULLATHA2006%40GMAIL.COM-00F0FF?style=for-the-badge&logo=gmail&logoColor=0B041B&labelColor=0B041B" alt="Email" /></a>
+  <a href="./arcade/index.html"><img src="https://img.shields.io/badge/ARCADE-5%20BROWSER%20GAMES-9B5DE5?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=0B041B" alt="Developer Arcade" /></a>
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rahul-g-012a36310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/rahulg_06/"><img src="https://img.shields.io/badge/LeetCode-rahulg__06-FFA116?style=flat-square&logo=leetcode&logoColor=111111" alt="LeetCode" /></a>
-  <a href="mailto:rahullatha2006@gmail.com"><img src="https://img.shields.io/badge/Email-rahullatha2006%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  I build end-to-end engineering systems spanning <strong>full-stack web applications</strong>, <strong>computer vision &amp; edge AI</strong>, and <strong>embedded hardware prototypes</strong>. Electronics &amp; Communication Engineering undergraduate at <strong>Chennai Institute of Technology</strong> and <strong>5× National Hackathon Finalist</strong>.
 </p>
 
----
+<p align="center">
+  <img alt="Character Stats and Loadout HUD" src="./assets/vice-edition/02-character-hud.svg" width="100%" />
+</p>
 
-### Selected Work
+<p align="center">
+  <img alt="Featured Missions and Case Files" src="./assets/vice-edition/03-mission-reel.svg" width="100%" />
+</p>
+
+### Featured Missions
 
 <table>
   <tr>
@@ -41,7 +44,7 @@
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Rahulguna06/leetcode-solutions">leetcode-solutions</a></strong><br />
-      <sub>Accepted Java LeetCode solutions archived one problem per commit with verbatim source code, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis. Companion archive to <a href="https://leetcode.com/u/rahulg_06/">60 solved problems</a> (50 in Java).</sub><br /><br />
+      <sub>Accepted Java LeetCode solutions archived with verbatim source code, variable mappings, step-by-step walkthroughs, edge cases, and complexity analysis. Now covers <strong>#1–#58 (58/58)</strong> across <strong>26 merged PRs</strong> — companion archive to <a href="https://leetcode.com/u/rahulg_06/">100 solved Algorithms problems</a> (23 Easy · 58 Med · 19 Hard).</sub><br /><br />
       <code>Java</code> <code>Algorithms</code> <code>Data Structures</code>
     </td>
   </tr>
@@ -60,7 +63,11 @@
 
 </details>
 
----
+<br />
+
+<p align="center">
+  <img alt="Minimap Radar and Skill Telemetry" src="./assets/vice-edition/04-radar-telemetry.svg" width="100%" />
+</p>
 
 ### Technical Stack
 
@@ -72,39 +79,25 @@
 | **AI & Computer Vision** | `MediaPipe Hands` · `OpenCV` · `scikit-learn` · `TensorFlow Lite Micro` |
 | **Currently Exploring** | `Spring Boot` · `STM32` · `FreeRTOS` |
 
----
-
-### Activity
+### Live Telemetry
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahulguna06&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahulguna06&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahulguna06&theme=github_dark" alt="Rahul G GitHub Profile Summary" width="100%" />
-  </picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahulguna06&theme=tokyonight" alt="Rahul G GitHub Profile Summary" width="100%" />
 </div>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=github_dark" alt="Rahul G GitHub Stats" width="48%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=github_dark" alt="Rahul G Top Languages" width="48%" />
-  </picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=tokyonight" alt="Rahul G GitHub Stats" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=tokyonight" alt="Rahul G Top Languages" width="48%" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Rahulguna06&theme=github-dark-blue&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Rahulguna06&theme=default&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=github-dark-blue&hide_border=true" alt="Rahul G Contribution Streak" width="68%" />
-  </picture>
+  <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=radical&hide_border=true" alt="Rahul G Contribution Streak" width="68%" />
 </p>
 
-<sub>
-  Open to software engineering, full-stack, and embedded/IoT collaborations. Previous showcase media and playable <a href="./arcade/index.html">Developer Arcade</a> remain archived in this repository.
-</sub>
+<p align="center">
+  <img alt="End of Reel — Press Start to Connect" src="./assets/vice-edition/05-outro-credits.svg" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Open to software engineering, full-stack, and embedded/IoT collaborations · Previous showcase videos &amp; playable <a href="./arcade/index.html">Developer Arcade</a> remain archived in this repository.</sub>
+</p>
