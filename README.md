@@ -79,19 +79,10 @@
 | **AI & Computer Vision** | `MediaPipe Hands` · `OpenCV` · `scikit-learn` · `TensorFlow Lite Micro` |
 | **Currently Exploring** | `Spring Boot` · `STM32` · `FreeRTOS` |
 
-### Live Telemetry
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rahulguna06&theme=tokyonight" alt="Rahul G GitHub Profile Summary" width="100%" />
-</div>
+### Live Telemetry · 2027 Season
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rahulguna06&theme=tokyonight" alt="Rahul G GitHub Stats" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rahulguna06&theme=tokyonight" alt="Rahul G Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=radical&hide_border=true" alt="Rahul G Contribution Streak" width="68%" />
+  <img src="https://streak-stats.demolab.com/?user=Rahulguna06&theme=radical&hide_border=true&starting_year=2027" alt="Rahul G 2027 Contribution Streak" width="72%" />
 </p>
 
 <p align="center">
