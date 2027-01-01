@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Skill Telemetry and Minimap Radar">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090318"/>
+      <stop offset="55%" stop-color="#180832"/>
+      <stop offset="100%" stop-color="#2B093B"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#FFC857"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00B8FF"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9B5DE5"/>
+      <stop offset="100%" stop-color="#FF2A85"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="radarBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#072235"/>
+      <stop offset="70%" stop-color="#0A1228"/>
+      <stop offset="100%" stop-color="#060212"/>
+    </radialGradient>
+    <clipPath id="clip4">
+      <rect x="0" y="0" width="1200" height="250" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ping { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes eq1 { 0%, 100% { height: 22px; y: 168px; } 50% { height: 78px; y: 112px; } }
+    @keyframes eq2 { 0%, 100% { height: 64px; y: 126px; } 50% { height: 26px; y: 164px; } }
+    @keyframes eq3 { 0%, 100% { height: 34px; y: 156px; } 50% { height: 92px; y: 98px; } }
+    @keyframes eq4 { 0%, 100% { height: 82px; y: 108px; } 50% { height: 30px; y: 160px; } }
+    @keyframes eq5 { 0%, 100% { height: 42px; y: 148px; } 50% { height: 70px; y: 120px; } }
+    .sweepArm { transform-origin: 148px 146px; animation: spin 4.2s linear infinite; }
+    .blip { animation: ping 1.8s ease-in-out infinite; }
+    .b1 { animation: eq1 1.4s ease-in-out infinite; }
+    .b2 { animation: eq2 1.1s ease-in-out infinite; }
+    .b3 { animation: eq3 1.7s ease-in-out infinite; }
+    .b4 { animation: eq4 1.25s ease-in-out infinite; }
+    .b5 { animation: eq5 1.55s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#clip4)">
+    <rect width="1200" height="250" fill="url(#bg4)"/>
+
+    <!-- Header -->
+    <rect x="0" y="0" width="1200" height="42" fill="#060210" fill-opacity="0.78"/>
+    <rect x="0" y="41" width="1200" height="1.5" fill="#00F0FF" opacity="0.45"/>
+    <text x="30" y="26" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.8" fill="#FFFFFF">REEL 04 // MINIMAP RADAR &amp; SKILL TELEMETRY</text>
+    <text x="1170" y="26" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="2" fill="#FFC857">CHENNAI · UTC +05:30</text>
+
+    <!-- Radar Minimap -->
+    <circle cx="148" cy="146" r="82" fill="url(#radarBg)" stroke="#00F0FF" stroke-width="2" stroke-opacity="0.8"/>
+    <circle cx="148" cy="146" r="56" fill="none" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+    <circle cx="148" cy="146" r="30" fill="none" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="66" y1="146" x2="230" y2="146" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.22"/>
+    <line x1="148" y1="64" x2="148" y2="228" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.22"/>
+    <!-- Rotating Sweep Wedge -->
+    <g class="sweepArm">
+      <path d="M148,146 L148,66 A80,80 0 0,1 206,92 Z" fill="url(#sweepGrad)"/>
+      <line x1="148" y1="146" x2="148" y2="66" stroke="#00F0FF" stroke-width="2"/>
+    </g>
+    <!-- Player Center & Skill Blips -->
+    <circle cx="148" cy="146" r="5" fill="#FFFFFF"/>
+    <circle cx="148" cy="146" r="10" fill="none" stroke="#FF2A85" stroke-width="1.6" class="blip"/>
+    <circle cx="116" cy="108" r="4" fill="#FF2A85" class="blip"/>
+    <text x="104" y="101" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#FF9AC6">JAVA</text>
+    <circle cx="186" cy="116" r="4" fill="#00F5D4" class="blip"/>
+    <text x="192" y="114" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#80FFDB">TS</text>
+    <circle cx="176" cy="184" r="4" fill="#FFC857" class="blip"/>
+    <text x="182" y="190" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#FFE066">AI</text>
+    <circle cx="106" cy="176" r="4" fill="#C792FF" class="blip"/>
+    <text x="86" y="186" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#D8B4FE">IOT</text>
+    <rect x="139" y="54" width="18" height="14" rx="3" fill="#0A0418" stroke="#FFC857" stroke-width="1"/>
+    <text x="148" y="65" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="800" fill="#FFC857">N</text>
+
+    <!-- Skill Telemetry Bars -->
+    <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5">
+      <!-- Row 1 -->
+      <text x="272" y="84" font-weight="700" fill="#FFFFFF">JAVA &amp; DSA</text>
+      <text x="960" y="84" text-anchor="end" fill="#FFC857">100 SOLVED · #1–#58 IN REPO</text>
+      <rect x="272" y="92" width="688" height="11" rx="5.5" fill="#2A1244"/>
+      <rect x="272" y="92" width="654" height="11" rx="5.5" fill="url(#g1)"/>
+
+      <!-- Row 2 -->
+      <text x="272" y="122" font-weight="700" fill="#FFFFFF">TYPESCRIPT &amp; REACT</text>
+      <text x="960" y="122" text-anchor="end" fill="#00F5D4">REACT 19 · VITE · THREE.JS</text>
+      <rect x="272" y="130" width="688" height="11" rx="5.5" fill="#122B3B"/>
+      <rect x="272" y="130" width="632" height="11" rx="5.5" fill="url(#g2)"/>
+
+      <!-- Row 3 -->
+      <text x="272" y="160" font-weight="700" fill="#FFFFFF">NODE.JS &amp; TOOLING</text>
+      <text x="960" y="160" text-anchor="end" fill="#C792FF">ES MODULES · CLI · CI</text>
+      <rect x="272" y="168" width="688" height="11" rx="5.5" fill="#26133B"/>
+      <rect x="272" y="168" width="604" height="11" rx="5.5" fill="url(#g3)"/>
+
+      <!-- Row 4 -->
+      <text x="272" y="198" font-weight="700" fill="#FFFFFF">EMBEDDED &amp; EDGE AI</text>
+      <text x="960" y="198" text-anchor="end" fill="#FF9AC6">ESP32-S3 · ARM · TFLITE MICRO</text>
+      <rect x="272" y="206" width="688" height="11" rx="5.5" fill="#2A1244"/>
+      <rect x="272" y="206" width="588" height="11" rx="5.5" fill="url(#g1)"/>
+    </g>
+
+    <!-- Signal Equalizer Panel -->
+    <rect x="992" y="64" width="178" height="162" rx="10" fill="#0D051E" fill-opacity="0.9" stroke="#FF2A85" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="1081" y="88" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#00F0FF">SIGNAL: LIVE</text>
+    <rect x="1018" y="140" width="14" height="50" rx="3" fill="#FF2A85" class="b1"/>
+    <rect x="1040" y="120" width="14" height="70" rx="3" fill="#FF7A45" class="b2"/>
+    <rect x="1062" y="110" width="14" height="80" rx="3" fill="#FFC857" class="b3"/>
+    <rect x="1084" y="124" width="14" height="66" rx="3" fill="#00F5D4" class="b4"/>
+    <rect x="1106" y="138" width="14" height="52" rx="3" fill="#00B8FF" class="b5"/>
+    <rect x="1128" y="126" width="14" height="64" rx="3" fill="#9B5DE5" class="b2"/>
+    <text x="1081" y="212" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#B8A6D9">EXPLORING: SPRING · STM32</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="13.5" fill="none" stroke="#FF2A85" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+</svg>
