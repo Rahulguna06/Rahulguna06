@@ -67,14 +67,14 @@
 
     <rect x="320" y="68" width="268" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.4"/>
     <text x="340" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#00F0FF">GITHUB XP</text>
-    <text x="340" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">330</text>
+    <text x="340" y="138" font-family="'Impact', 'Arial Black', 'Segoe UI', sans-serif" font-size="40" fill="#FFFFFF">340</text>
     <text x="430" y="134" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#00F5D4">CONTRIBS</text>
     <text x="340" y="160" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#C9BCE3">39 MERGED PRs · 5 REPOS</text>
     <rect x="340" y="176" width="228" height="10" rx="5" fill="#122B3B"/>
     <rect x="340" y="176" width="0" height="10" rx="5" fill="url(#barCyan)">
-      <animate attributeName="width" values="0;150;150" keyTimes="0;0.4;1" dur="4.2s" fill="freeze"/>
+      <animate attributeName="width" values="0;155;155" keyTimes="0;0.4;1" dur="4.2s" fill="freeze"/>
     </rect>
-    <text x="340" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">116 IN 2027 SEASON</text>
+    <text x="340" y="200" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#9E8DC2">126 IN 2027 SEASON</text>
 
     <rect x="610" y="68" width="268" height="142" rx="10" fill="#100622" fill-opacity="0.9" stroke="#FFC857" stroke-opacity="0.65" stroke-width="1.4"/>
     <text x="630" y="96" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#FFC857">ACHIEVEMENTS</text>
